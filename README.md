@@ -52,6 +52,7 @@ My accepted LeetCode solutions in Java and patterns of question.
 | [2235-add-two-integers](https://github.com/harshik0007/DSA/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/harshik0007/DSA/tree/master/2413-smallest-even-multiple) |
 | [2427-number-of-common-factors](https://github.com/harshik0007/DSA/tree/master/2427-number-of-common-factors) |
+| [2469-convert-the-temperature](https://github.com/harshik0007/DSA/tree/master/2469-convert-the-temperature) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/harshik0007/DSA/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/harshik0007/DSA/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2652-sum-multiples](https://github.com/harshik0007/DSA/tree/master/2652-sum-multiples) |
